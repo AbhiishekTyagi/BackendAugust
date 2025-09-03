@@ -1,0 +1,355 @@
+{
+	"info": {
+		"_postman_id": "bcc28c35-a37f-4c31-baed-087a25aee8d7",
+		"name": "PracticeSeptember",
+		"description": "Practice the Concept of API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "45527022"
+	},
+	"item": [
+		{
+			"name": "https://secrets-api.appbrewery.com/register",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "username",
+							"value": "Laviii",
+							"type": "text"
+						},
+						{
+							"key": "password",
+							"value": "1234",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "https://secrets-api.appbrewery.com/register",
+					"protocol": "https",
+					"host": [
+						"secrets-api",
+						"appbrewery",
+						"com"
+					],
+					"path": [
+						"register"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "https://secrets-api.appbrewery.com/all?page=1",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "1234",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "Lavish",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://secrets-api.appbrewery.com/all?page=1",
+					"protocol": "https",
+					"host": [
+						"secrets-api",
+						"appbrewery",
+						"com"
+					],
+					"path": [
+						"all"
+					],
+					"query": [
+						{
+							"key": "page",
+							"value": "1"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": " https://secrets-api.appbrewery.com/generate-api-key",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://secrets-api.appbrewery.com/generate-api-key",
+					"protocol": "https",
+					"host": [
+						"secrets-api",
+						"appbrewery",
+						"com"
+					],
+					"path": [
+						"generate-api-key"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "https://secrets-api.appbrewery.com/filter?score=2&apiKey=7602ce1d-f33f-4a7c-8617-3294fc03395a",
+			"request": {
+				"auth": {
+					"type": "apikey",
+					"apikey": [
+						{
+							"key": "in",
+							"value": "query",
+							"type": "string"
+						},
+						{
+							"key": "value",
+							"value": "4VGP2DN-6EWM4SJ-N6FGRHV-Z3PR3TT",
+							"type": "string"
+						},
+						{
+							"key": "key",
+							"value": "key",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://secrets-api.appbrewery.com/filter?score=2&apiKey=7602ce1d-f33f-4a7c-8617-3294fc03395a",
+					"protocol": "https",
+					"host": [
+						"secrets-api",
+						"appbrewery",
+						"com"
+					],
+					"path": [
+						"filter"
+					],
+					"query": [
+						{
+							"key": "score",
+							"value": "2"
+						},
+						{
+							"key": "apiKey",
+							"value": "7602ce1d-f33f-4a7c-8617-3294fc03395a"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "https://secrets-api.appbrewery.com/get-auth-token",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "username",
+							"value": "Laviii",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "1234",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "username",
+							"value": "Laviii",
+							"type": "text"
+						},
+						{
+							"key": "password",
+							"value": "1234",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "https://secrets-api.appbrewery.com/get-auth-token",
+					"protocol": "https",
+					"host": [
+						"secrets-api",
+						"appbrewery",
+						"com"
+					],
+					"path": [
+						"get-auth-token"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "https://secrets-api.appbrewery.com/secrets/2",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "5eaa45bb-0033-4104-b759-63c6fa2fa732",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://secrets-api.appbrewery.com/secrets/2",
+					"protocol": "https",
+					"host": [
+						"secrets-api",
+						"appbrewery",
+						"com"
+					],
+					"path": [
+						"secrets",
+						"2"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "https://secrets-api.appbrewery.com/secrets",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "5eaa45bb-0033-4104-b759-63c6fa2fa732",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "secret",
+							"value": "\"Keep lEARNING \"",
+							"type": "text"
+						},
+						{
+							"key": "score",
+							"value": "23",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "https://secrets-api.appbrewery.com/secrets",
+					"protocol": "https",
+					"host": [
+						"secrets-api",
+						"appbrewery",
+						"com"
+					],
+					"path": [
+						"secrets"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "https://secrets-api.appbrewery.com/secrets/51",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "5eaa45bb-0033-4104-b759-63c6fa2fa732",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PATCH",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "secret",
+							"value": "\"Happy Life come with great price\"",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "https://secrets-api.appbrewery.com/secrets/51",
+					"protocol": "https",
+					"host": [
+						"secrets-api",
+						"appbrewery",
+						"com"
+					],
+					"path": [
+						"secrets",
+						"51"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "https://secrets-api.appbrewery.com/secrets/51",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "5eaa45bb-0033-4104-b759-63c6fa2fa732",
+							"type": "string"
+						}
+					]
+				},
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "https://secrets-api.appbrewery.com/secrets/51",
+					"protocol": "https",
+					"host": [
+						"secrets-api",
+						"appbrewery",
+						"com"
+					],
+					"path": [
+						"secrets",
+						"51"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
